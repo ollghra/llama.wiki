@@ -10,13 +10,14 @@
 
 ### Full list of headers
 (output of find . -name *.h)
-`libc/include/string.h  
+```
+libc/include/string.h  
 libc/include/stdio.h  
 libc/include/stdlib.h  
 libc/include/sys/cdefs.h  
 kernel/include/kernel/vga.h  
-kernel/include/kernel/tty.h`
-
+kernel/include/kernel/tty.h
+````
 ## Runtime Order
 - The kernel implements the correct way of invoking global constructors (useful for C++ code and C code using `__attribute__((constructor))`). The kernel initialization is done in three steps:
     1. First the `kernel_early()` function is called which sets up the essential kernel features (such as the kernel log). 
