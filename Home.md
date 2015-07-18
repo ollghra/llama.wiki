@@ -7,6 +7,7 @@
     - The standard headers use a BSD-like scheme where sys/cdefs.h declares a bunch of useful preprocessor macros meant for internal use by the standard library. 
          - eg. all the function prototypes are wrapped in `extern "C" {` and `}` such that C++ code can correctly link against libc (as libc doesn't use C++ linkage). Note also how the compiler provides the internal keyword `__restrict` unconditionally (even in C89) mode, which is useful for adding the restrict keyword to function prototypes even when compiling code in pre-C99 mode.
     - The special `__is_llama_libc` macro lets the source code detect whether it is part of the libc.
+
 ### Full list of headers
 (output of find . -name *.h)
     libc/include/string.h
