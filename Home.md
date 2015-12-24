@@ -11,12 +11,24 @@
 ### Full list of headers
 (output of find . -name *.h)
 ```
-libc/include/string.h  
-libc/include/stdio.h  
-libc/include/stdlib.h  
-libc/include/sys/cdefs.h  
-kernel/include/kernel/vga.h  
-kernel/include/kernel/tty.h
+./kernel/include/kernel/tty.h
+./kernel/include/kernel/vga.h
+./kernel/include/arch/i386/gdt.h
+./kernel/include/arch/i386/int.h
+./kernel/include/arch/i386/inoutb.h
+./sysroot/usr/include/kernel/tty.h
+./sysroot/usr/include/kernel/vga.h
+./sysroot/usr/include/sys/cdefs.h
+./sysroot/usr/include/stdlib.h
+./sysroot/usr/include/stdio.h
+./sysroot/usr/include/string.h
+./sysroot/usr/include/arch/i386/gdt.h
+./sysroot/usr/include/arch/i386/int.h
+./sysroot/usr/include/arch/i386/inoutb.h
+./libc/include/sys/cdefs.h
+./libc/include/stdlib.h
+./libc/include/stdio.h
+./libc/include/string.h
 ````
 ## Runtime Order
 - The kernel implements the correct way of invoking global constructors (useful for C++ code and C code using `__attribute__((constructor))`). The kernel initialization is done in three steps:
